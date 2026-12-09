@@ -1,11 +1,9 @@
 # Milestone 5 — Comprehensive Assessment
 
-**Total questions:** 15  
-**Result:** 15/15 (100%)
+**Total:** 15 questions  
+**Recorded result:** 15/15 (100%)
 
-Answer each question by selecting the best option and explaining the reasoning.
-
-## Questions
+Attempt the questions before consulting the answer key. For long-term revision, explain why each incorrect option is less suitable, not only why the selected answer is right.
 
 ### 1. Decomposition
 A banking application separates customer registration, account management, money transfers, and transaction history into distinct components. Which skill is being used?

@@ -1,90 +1,85 @@
-# Milestone 5 — Lesson Knowledge Checks
+# Milestone 5 — Lesson Knowledge Checks and Review Record
 
-This file records the core knowledge-check concepts and the learner's results across the eight lessons. The lessons were completed successfully.
+This file preserves the knowledge-check coverage and the learner's completion results. Use the prompts as retrieval practice: answer from memory, explain why, and create a new example.
 
 ## Lesson 1 — Introduction to Computational Thinking
-The checks covered:
-- recognising decomposition in a clinic booking process;
-- identifying patterns in repeated operations;
+Topics checked:
+- identifying decomposition in a clinic booking process;
+- recognising repeated operations;
 - selecting relevant information through abstraction;
-- recognising algorithm development as precise ordered steps;
-- evaluating correctness and handling unusual cases.
-
-**Result:** All lesson checks answered correctly.
+- identifying algorithm development as precise ordered steps;
+- evaluating a solution.
+**Recorded result:** All lesson checks answered correctly.
 
 ## Lesson 2 — Decomposition in Greater Depth
-The checks covered:
-- breaking a banking system into meaningful components;
-- distinguishing component responsibility from dependency;
-- distinguishing dependency from sequence;
-- avoiding both under-decomposition and over-decomposition.
-
-**Result:** 6/6 correct.
+Topics checked:
+- decomposing a banking system into responsibilities;
+- distinguishing responsibilities, dependencies, and sequence;
+- recognising hierarchical decomposition;
+- avoiding under-decomposition and over-decomposition.
+**Recorded result:** 6/6 correct.
 
 ## Lesson 3 — Pattern Recognition in Greater Depth
-The checks covered:
-- recognising repeated process structures;
-- distinguishing meaningful patterns from superficial similarities;
-- avoiding the assumption that repeated symptoms prove a shared cause;
-- using patterns carefully when developing generalisations.
-
-**Result:** 6/6 correct.
+Topics checked:
+- identifying repeated process structures;
+- distinguishing useful patterns from superficial similarities;
+- avoiding unsupported conclusions about shared causes;
+- using generalisations cautiously.
+**Recorded result:** 6/6 correct.
 
 ## Lesson 4 — Abstraction in Greater Depth
-The checks covered:
+Topics checked:
 - selecting information relevant to a task;
 - distinguishing abstraction from scope;
 - identifying over-abstraction and under-abstraction;
 - understanding simplified models and changing requirements.
-
-**Result:** 6/6 correct.
+**Recorded result:** 6/6 correct.
 
 ## Lesson 5 — Algorithms and Step-by-Step Thinking
-The checks covered:
+Topics checked:
 - why vague instructions are insufficient;
-- the importance of correct sequence;
-- using conditions to select outcomes;
-- using loops for repeated work;
-- distinguishing inputs, processing, and outputs;
+- why sequence matters;
+- using conditions and loops;
+- identifying input, processing, and output;
 - rejecting invalid quantities;
-- handling server failures without falsely confirming success;
-- defining a clear stopping condition.
-
-**Result:** All 9 checks answered correctly.
+- handling uncertain server outcomes safely;
+- defining a stopping condition.
+**Recorded result:** All 9 checks answered correctly.
 
 ## Lesson 6 — Pseudocode and Representing Algorithms
-The checks covered:
+Topics checked:
 - tracing conditional branches;
-- calculating values through assignments;
-- tracking the order of arithmetic operations;
-- tracing loop output and stopping conditions;
-- why pseudocode helps organise logic before language syntax;
-- understanding inclusive conditions such as `>=`;
-- evaluating conditions against current values.
-
-**Result:** All 8 checks answered correctly.
+- tracking variable assignments;
+- following arithmetic operations in order;
+- tracing loops and stopping conditions;
+- understanding why pseudocode is useful;
+- interpreting inclusive comparisons such as `>=`;
+- evaluating conditions using current values.
+**Recorded result:** All 8 checks answered correctly.
 
 ## Lesson 7 — Evaluating Algorithms
-The checks covered:
+Topics checked:
 - identifying incomplete validation;
 - recognising linear search as `O(n)`;
-- identifying reliability concerns in simultaneous bookings;
-- recognising efficiency trade-offs;
+- identifying reliability issues in simultaneous bookings;
+- recognising time/memory trade-offs;
 - testing boundary values;
-- selecting useful values around an accepted range;
-- understanding that organised algorithms can reduce unnecessary work.
-
-**Result:** All 7 checks answered correctly.
+- selecting values around an accepted range;
+- understanding why organised algorithms can reduce unnecessary work.
+**Recorded result:** All 7 checks answered correctly.
 
 ## Lesson 8 — Integrating Computational Thinking
-The checks covered:
+Topics checked:
 - decomposing banking responsibilities;
 - recognising repeated operations;
 - abstracting relevant booking information;
 - sequencing validation before saving;
-- translating a solution into a programming language while preserving its logic;
-- revisiting an algorithm when concurrency problems are discovered;
-- defining computational thinking;
-- recognising the relationship among the core skills.
+- preserving logic when translating into a programming language;
+- revisiting an algorithm after discovering a concurrency problem;
+- explaining computational thinking;
+- integrating the five core skills.
+**Recorded result:** All 8 checks answered correctly.
 
-**Result:** All 8 checks answered correctly.
+## How to use these records later
+
+For each topic, write a fresh example from a system not used in the lesson. If you can only repeat the original example, revisit the relevant lesson and practise transferring the concept to a new situation.
